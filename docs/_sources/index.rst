@@ -23,7 +23,7 @@ All of the code is open source and available on our GitHub repository, so if thi
 
 Load Voices Tab
 ###############
-.. image:: ../_static/LoadVoices.png
+.. image:: ../_images/LoadVoices.png
   :width: 400
   :alt: Load voices window
 
@@ -60,7 +60,7 @@ Only the files selected (in blue) will be analyzed. By default we will select al
 
 Settings Tab
 ############
-.. image:: ..//settings.png
+.. image:: ../_images/settings.png
   :width: 400
   :alt: Settings window
 
@@ -81,7 +81,7 @@ This file saves all of the parameters used in each measurement. Each measurement
 
 Results Tab
 =============
-.. image:: ..//output_window.png
+.. image:: ../_images/output_window.png
   :width: 400
   :alt: Results window
 
@@ -645,7 +645,7 @@ Visualization Nodes
 
 Spectrograms
 ============
-.. image:: ..//spectrogram.png
+.. image:: ../_images/spectrogram.png
   :width: 400
   :alt: Spectrogram
 VoiceLab creates full colour spectrograms. By default we use a wide-band window. You can adjust the window length. For example, for a narrow-band spectrogram, you can try 0.005 as a window length. You can also select a different colour palate. You can also overlay pitch, the first four formant frequencies, and intensity measures on the spectrogram.
@@ -657,7 +657,7 @@ VoiceLab creates full colour spectrograms. By default we use a wide-band window.
 
 Power Spectra
 ==============
-.. image:: ..//power_spectrum.png
+.. image:: ../_images/power_spectrum.png
   :width: 400
   :alt: Power spectrum
 

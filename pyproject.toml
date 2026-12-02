@@ -10,7 +10,11 @@ readme = "README.md"
 python = ">=3.9, <=3.11.10"
 llvmlite = "=0.42.0"
 numpy = ">=1.22"
-pyqt5-qt5 = ">=5.15.3"
+PyQt5 = ">=5.15.3,<6.0"
+PyQt5-Qt5 = [
+    {version = "5.15.2", markers = "sys_platform == 'win32'"},
+    {version = ">=5.15.14,<5.16", markers = "sys_platform != 'win32'"},
+]
 QDarkStyle = "3.2.3"
 praat-parselmouth = ">=0.4.1"
 librosa = ">=0.10.1"
@@ -18,7 +22,7 @@ openpyxl = ">=3.1.2"
 seaborn = ">=0.13.2"
 
 [tool.poetry.group.dev.dependencies]
-PyInstaller = ">=5.10,<7.0"
+PyInstaller = ">=6.22.1,<7.0"
 Sphinx = "<8.0.0"
 sphinx-autodoc2 = ">=0.4.2"
 sphinx_rtd_theme = ">=0.1.0"

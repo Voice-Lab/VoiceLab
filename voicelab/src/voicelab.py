@@ -1,5 +1,6 @@
 import qdarkstyle
 import sys
+from pathlib import Path
 from PyQt5.QtGui import *
 from PyQt5.QtWidgets import *
 from PyQt5.QtCore import *
@@ -35,7 +36,7 @@ class VoicelabWizard(QMainWindow):
         super().__init__()
 
         # set the icon in the corner of the window
-        self.setWindowIcon(QIcon('Voicelab/favicon.ico'))
+        self.setWindowIcon(QIcon(str(Path(__file__).resolve().parent / "Voicelab" / "favicon.ico")))
 
         # signals are created once and passed into each tab
         # TODO: this may be possible using a singleton class or some other OOP way

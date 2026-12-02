@@ -1,34 +1,26 @@
 # -*- mode: python ; coding: utf-8 -*-
 
-block_cipher = None
+from pathlib import Path
 
+from PyInstaller.utils.hooks import collect_data_files
 
-a = Analysis(['voicelab.py'],
-             pathex=['VoiceLab'],
-             binaries=[],
-             datas=[],
-             hiddenimports=[],
-             hookspath=[],
-             runtime_hooks=[],
-             excludes=[],
-             win_no_prefer_redirects=False,
-             win_private_assemblies=False,
-             cipher=block_cipher,
-             noarchive=False)
-pyz = PYZ(a.pure, a.zipped_data,
-             cipher=block_cipher)
-exe = EXE(pyz,
-          a.scripts,
-          a.binaries,
-          a.zipfiles,
-          a.datas,
-          [],
-          name='voicelab',
-          debug=False,
-          bootloader_ignore_signals=False,
-          strip=False,
-          upx=True,
-          upx_exclude=[],
-          runtime_tmpdir=None,
-          console=False,
-          icon='favicon.ico' )
+source_dir = Path(SPECPATH).resolve()
+project_dir = source_dir.parents[1]
+package_dir = source_dir / "Voicelab"
+icon = package_dir / "favicon.ico"
+
+a = Analysis(
+    [str(package_dir / "voicelab_script.py")],
+    pathex=[str(project_dir)],
+    datas=collect_data_files("librosa") + [(str(icon), "voicelab/src/Voicelab")],
+)
+pyz = PYZ(a.pure)
+exe = EXE(
+    pyz,
+    a.scripts,
+    a.binaries,
+    a.datas,
+    [],
+    name="voicelab",
+    console=False,
+)

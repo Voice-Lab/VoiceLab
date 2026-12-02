@@ -32,7 +32,6 @@ release = '2.2.0'
 
 html_title = "VoiceLab: Automated Reproducible Acoustic Analysis"
 html_favicon = 'favicon.ico'
-html_static_path = ['../_static', '../_static/images', '../_images']
 html_domain_indices = False
 html_use_index = False
 html_show_sphinx = False

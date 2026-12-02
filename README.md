@@ -40,6 +40,22 @@ If you use VoiceLab in your research, please cite it:
     * try: `voicelab` or `./voicelab`
     * You might need to run this to install a dependency:  `sudo apt-get install libxcb-xinerama0`
 
+### Build a standalone application
+
+From the repository root, use Python 3.11.10 and Poetry to install the locked dependencies.
+
+```sh
+poetry install
+```
+
+Run PyInstaller on the operating system you are building for.
+
+| Platform | Build command | Output |
+| --- | --- | --- |
+| Windows | `poetry run pyinstaller voicelab/src/voicelab_windows.spec` | `dist/VoiceLab.exe` |
+| macOS | `poetry run pyinstaller voicelab/src/voicelab_osx.spec` | `dist/VoiceLab.app` |
+| Ubuntu | `poetry run pyinstaller voicelab/src/voicelab_ubuntu.spec` | `dist/voicelab` |
+
 ### Changes from 1.3.1 to 2.0
 
 #### New Features

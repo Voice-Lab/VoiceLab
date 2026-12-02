@@ -14,7 +14,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.11.10'
+          python-version: '3.11'
       - name: Install documentation dependencies
         run: python -m pip install "Sphinx<8" sphinx-rtd-theme
       - name: Build documentation

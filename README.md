@@ -28,7 +28,7 @@ If you use VoiceLab in your research, please cite it:
 
 
 ### Installation instructions:
-* Install from pip using Python 3.9-3.11
+* Install from pip using Python 3.11.10. The updated Pillow dependency requires Python 3.11 or newer.
   * `pip install voicelab`
 * To install on Windows, download the .exe file from the releases page.
   * run the voicelab.exe file

@@ -7,7 +7,7 @@ license = "MIT"
 readme = "README.md"
 
 [tool.poetry.dependencies]
-python = ">=3.9, <=3.11.10"
+python = ">=3.11, <=3.11.10"
 llvmlite = "=0.42.0"
 numpy = ">=1.22"
 PyQt5 = ">=5.15.3,<6.0"
@@ -20,6 +20,8 @@ praat-parselmouth = ">=0.4.1"
 librosa = ">=0.10.1"
 openpyxl = ">=3.1.2"
 seaborn = ">=0.13.2"
+# Matplotlib uses Pillow; require its security-fixed release.
+Pillow = ">=13.0.0,<14"
 
 [tool.poetry.group.dev.dependencies]
 PyInstaller = ">=6.22.1,<7.0"
@@ -27,7 +29,6 @@ Sphinx = "<8.0.0"
 sphinx-autodoc2 = ">=0.4.2"
 sphinx_rtd_theme = ">=0.1.0"
 pytest = ">=7.3.0"
-myst = "^1.0.4"
 myst-parser = ">=2,<4"
 
 [build-system]

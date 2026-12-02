@@ -42,7 +42,7 @@ If you use VoiceLab in your research, please cite it:
 
 ### Build a standalone application
 
-From the repository root, use Python 3.11 and Poetry to install the locked dependencies.
+From the repository root, use Python 3.11.10 and Poetry to install the locked dependencies.
 
 ```sh
 poetry install
